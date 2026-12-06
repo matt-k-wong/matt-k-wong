@@ -15,6 +15,7 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 - **[`mkw-DAG-architect`](https://github.com/matt-k-wong/mkw-DAG-architect)** — Dependency-aware XML DAG prompt orchestration skill for coding agents.
 - **[`agent_governor`](https://github.com/matt-k-wong/agent_governor)** — Plan, action, and diff auditing CLI/skill for coding-agent workflows.
 - **[`local-llm-eval-harness`](https://github.com/matt-k-wong/local-llm-eval-harness)** — Zero-dependency OpenAI-compatible LLM eval harness with contamination-free frozen holdout suites, SHA-256 provenance, and paired MLX/Ollama runs.
+- **[`qwen-image-2.1-lora-pilot`](https://github.com/matt-k-wong/qwen-image-2.1-lora-pilot)** — Qwen Image 2.1 LoRA training recipe, CUDA step-timing/VRAM instrumentation patch for `ai-toolkit`, and 600-step NVIDIA A40 telemetry.
 
 **Systems, Geometry, DSP & Hardware**
 - **[`open-metrology-core`](https://github.com/matt-k-wong/open-metrology-core)** — Zero-dependency C++17 BVH mesh distance, SE(3) ICP & pose-graph optimization, TSDF/Surface Nets fusion, and subpixel laser triangulation.
