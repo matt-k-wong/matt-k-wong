@@ -22,4 +22,4 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 
 ---
 
-X: [@m51_m51](https://x.com/m51_m51) · Web: [app.hobbs-tach.com](https://app.hobbs-tach.com)
+Web: [app.hobbs-tach.com](https://app.hobbs-tach.com)
