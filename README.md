@@ -13,6 +13,7 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 - **[`autoresearch_mlx_mkw`](https://github.com/matt-k-wong/autoresearch_mlx_mkw)** — Native MLX port of `autoresearch` with a Gated DeltaNet + attention hybrid and pure-MLX Muon optimizer.
 - **[`mkw-DAG-architect`](https://github.com/matt-k-wong/mkw-DAG-architect)** — Dependency-aware XML DAG prompt orchestration skill for coding agents.
 - **[`agent_governor`](https://github.com/matt-k-wong/agent_governor)** — Plan, action, and diff auditing CLI/skill for coding-agent workflows.
+- **[`local-llm-eval-harness`](https://github.com/matt-k-wong/local-llm-eval-harness)** — Zero-dependency OpenAI-compatible LLM eval harness with contamination-free frozen holdout suites, SHA-256 provenance, and paired MLX/Ollama runs.
 
 **Systems, Geometry, DSP & Hardware**
 - **[`open-metrology-core`](https://github.com/matt-k-wong/open-metrology-core)** — Zero-dependency C++17 BVH mesh distance, SE(3) ICP & pose-graph optimization, TSDF/Surface Nets fusion, and subpixel laser triangulation.
