@@ -4,6 +4,7 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 
 #### Production Software
 - **[Hobbs-Tach / Sectional](https://app.hobbs-tach.com)** *(private repo)* — Dispatcher-first flight-school operations SaaS (scheduling, AVWX weather/ADS-B disruption detection, maintenance tracking, Stripe & QuickBooks Online billing sync, offline PWA).
+- **[Attentiv](https://demo.attentiv.me)** *(private repo)* — Patient-care journey companion platform (audited staff inbox, safety intake, PHI leak-prevention gates, Supabase/Postgres migrations).
 
 #### Selected Open-Source Work
 
@@ -23,4 +24,4 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 
 ---
 
-Web: [app.hobbs-tach.com](https://app.hobbs-tach.com)
+Live apps: [app.hobbs-tach.com](https://app.hobbs-tach.com) · [demo.attentiv.me](https://demo.attentiv.me)
