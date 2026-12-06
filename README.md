@@ -1,8 +1,11 @@
 ### Matt Wong
 
-Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, **C++/Rust geometry & DSP**, and **first-principles hardware/physics projects**.
+Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, **C++/Rust geometry & DSP**, and **production aviation SaaS**.
 
-#### Selected Work
+#### Production Software
+- **[Hobbs-Tach / Sectional](https://app.hobbs-tach.com)** *(private repo)* — Dispatcher-first flight-school operations SaaS (scheduling, AVWX weather/ADS-B disruption detection, maintenance tracking, Stripe & QuickBooks Online billing sync, offline PWA).
+
+#### Selected Open-Source Work
 
 **Local AI & Agent Tooling**
 - **[`mlx-flash`](https://github.com/matt-k-wong/mlx-flash)** — Flash weight streaming for Apple Silicon MLX to run 30B–70B+ models on 16–32 GB Macs via predictive SSD prefetching and hybrid disk KV caching.
@@ -16,8 +19,7 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 - **[`smf-replay-benchmark`](https://github.com/matt-k-wong/smf-replay-benchmark)** — Quasi-static EM physics notes, zero-dependency synthetic 5-tone metal-detector replay benchmark, and measured buried-object evaluations.
 - **[`la-marzocco-gs3-gicar-toolkit`](https://github.com/matt-k-wong/la-marzocco-gs3-gicar-toolkit)** — PCB reverse-engineering reference, connector mapping, and non-destructive SSR interposer design for the La Marzocco GS3.
 - **[`aetheris_game_engine`](https://github.com/matt-k-wong/aetheris_game_engine)** — Clean-room Rust 2.5D/3D engine with CPU software rasterizer and WGPU architecture.
-- **[`Stellar_DSP_PID`](https://github.com/matt-k-wong/Stellar_DSP_PID)** — Experimental Rust DSP telescope-mount guider combining filtered PID feedback and periodic-error feed-forward.
 
 ---
 
-X: [@m51_m51](https://x.com/m51_m51)
+X: [@m51_m51](https://x.com/m51_m51) · Web: [app.hobbs-tach.com](https://app.hobbs-tach.com)
