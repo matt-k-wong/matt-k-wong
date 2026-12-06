@@ -1,0 +1,22 @@
+### Matt Wong
+
+Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, **Rust engines & DSP**, and **first-principles hardware/physics projects**.
+
+#### Selected Work
+
+**Local AI & Agent Tooling**
+- **[`mlx-flash`](https://github.com/matt-k-wong/mlx-flash)** — Flash weight streaming for Apple Silicon MLX to run 30B–70B+ models on 16–32 GB Macs via predictive SSD prefetching and hybrid disk KV caching.
+- **[`turboquant-mlx-full`](https://github.com/matt-k-wong/turboquant-mlx-full)** — Full weight + KV-cache TurboQuant implementation for MLX on Apple Silicon.
+- **[`autoresearch_mlx_mkw`](https://github.com/matt-k-wong/autoresearch_mlx_mkw)** — Native MLX port of `autoresearch` with a Gated DeltaNet + attention hybrid and pure-MLX Muon optimizer.
+- **[`mkw-DAG-architect`](https://github.com/matt-k-wong/mkw-DAG-architect)** — Dependency-aware XML DAG prompt orchestration skill for coding agents.
+- **[`agent_governor`](https://github.com/matt-k-wong/agent_governor)** — Plan, action, and diff auditing CLI/skill for coding-agent workflows.
+
+**Systems, DSP & Hardware**
+- **[`smf-replay-benchmark`](https://github.com/matt-k-wong/smf-replay-benchmark)** — Quasi-static EM physics notes, zero-dependency synthetic 5-tone metal-detector replay benchmark, and measured buried-object evaluations.
+- **[`la-marzocco-gs3-gicar-toolkit`](https://github.com/matt-k-wong/la-marzocco-gs3-gicar-toolkit)** — PCB reverse-engineering reference, connector mapping, and non-destructive SSR interposer design for the La Marzocco GS3.
+- **[`aetheris_game_engine`](https://github.com/matt-k-wong/aetheris_game_engine)** — Clean-room Rust 2.5D/3D engine with CPU software rasterizer and WGPU architecture.
+- **[`Stellar_DSP_PID`](https://github.com/matt-k-wong/Stellar_DSP_PID)** — Experimental Rust DSP telescope-mount guider combining filtered PID feedback and periodic-error feed-forward.
+
+---
+
+X: [@m51_m51](https://x.com/m51_m51)
