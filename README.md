@@ -16,6 +16,7 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 - **[`agent_governor`](https://github.com/matt-k-wong/agent_governor)** — Plan, action, and diff auditing CLI/skill for coding-agent workflows.
 - **[`local-llm-eval-harness`](https://github.com/matt-k-wong/local-llm-eval-harness)** — Zero-dependency OpenAI-compatible LLM eval harness with contamination-free frozen holdout suites, SHA-256 provenance, and paired MLX/Ollama runs.
 - **[`qwen-image-2.1-lora-pilot`](https://github.com/matt-k-wong/qwen-image-2.1-lora-pilot)** — Fine-tuning a custom subject LoRA for Qwen Image 2.1 on a single NVIDIA A40 (~$0.46), with reproducible configs, CUDA speed/VRAM instrumentation, and 600-step telemetry.
+- **[`cad-verifiable-eval`](https://github.com/matt-k-wong/cad-verifiable-eval)** — Closed-loop verifiable parametric CAD benchmark (`build123d` / OpenCASCADE B-rep) with 5 mechanical parts and 97 analytical geometry gates.
 
 **Systems, Geometry, DSP & Hardware**
 - **[`open-metrology-core`](https://github.com/matt-k-wong/open-metrology-core)** — Zero-dependency C++17 BVH mesh distance, SE(3) ICP & pose-graph optimization, TSDF/Surface Nets fusion, and subpixel laser triangulation.
