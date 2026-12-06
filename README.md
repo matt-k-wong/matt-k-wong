@@ -1,6 +1,6 @@
 ### Matt Wong
 
-Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, **Rust engines & DSP**, and **first-principles hardware/physics projects**.
+Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, **C++/Rust geometry & DSP**, and **first-principles hardware/physics projects**.
 
 #### Selected Work
 
@@ -11,7 +11,8 @@ Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, 
 - **[`mkw-DAG-architect`](https://github.com/matt-k-wong/mkw-DAG-architect)** — Dependency-aware XML DAG prompt orchestration skill for coding agents.
 - **[`agent_governor`](https://github.com/matt-k-wong/agent_governor)** — Plan, action, and diff auditing CLI/skill for coding-agent workflows.
 
-**Systems, DSP & Hardware**
+**Systems, Geometry, DSP & Hardware**
+- **[`open-metrology-core`](https://github.com/matt-k-wong/open-metrology-core)** — Zero-dependency C++17 BVH mesh distance, SE(3) ICP & pose-graph optimization, TSDF/Surface Nets fusion, and subpixel laser triangulation.
 - **[`smf-replay-benchmark`](https://github.com/matt-k-wong/smf-replay-benchmark)** — Quasi-static EM physics notes, zero-dependency synthetic 5-tone metal-detector replay benchmark, and measured buried-object evaluations.
 - **[`la-marzocco-gs3-gicar-toolkit`](https://github.com/matt-k-wong/la-marzocco-gs3-gicar-toolkit)** — PCB reverse-engineering reference, connector mapping, and non-destructive SSR interposer design for the La Marzocco GS3.
 - **[`aetheris_game_engine`](https://github.com/matt-k-wong/aetheris_game_engine)** — Clean-room Rust 2.5D/3D engine with CPU software rasterizer and WGPU architecture.
