@@ -3,8 +3,8 @@
 Building **local AI systems on Apple Silicon (MLX)**, **coding-agent tooling**, **C++/Rust geometry & DSP**, and **production aviation SaaS**.
 
 #### Production Software
-- **[Hobbs-Tach / Sectional](https://app.hobbs-tach.com)** *(private repo)* — Dispatcher-first flight-school operations SaaS (scheduling, AVWX weather/ADS-B disruption detection, maintenance tracking, Stripe & QuickBooks Online billing sync, offline PWA).
-- **[Attentiv](https://demo.attentiv.me)** *(private repo)* — Patient-care journey companion platform (audited staff inbox, safety intake, PHI leak-prevention gates, Supabase/Postgres migrations).
+- **[Hobbs-Tach](https://app.hobbs-tach.com)** *(private, 780+ commits)* — Live production aviation operations application with automated end-to-end, offline, and security test suites.
+- **[Attentiv](https://demo.attentiv.me)** *(private, 130+ commits)* — Live patient-care journey companion with automated privacy-boundary and integration test gates.
 
 #### Selected Open-Source Work
 
